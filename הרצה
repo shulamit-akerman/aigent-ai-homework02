@@ -1,0 +1,8 @@
+The system cannot find the path specified.
+The system cannot find the path specified.
+'ח' is not recognized as an internal or external command,
+operable program or batch file.
+C:\Users\user1\Desktop\aigent ai\homework\02-homework-restaurant\app.py:23: UserWarning: The parameters have been moved from the Blocks constructor to the launch() method in Gradio 6.0: css. Please pass these parameters to launch() instead.
+  with gr.Blocks(
+* Running on local URL:  http://127.0.0.1:7860
+* To create a public link, set `share=True` in `launch()`.
